@@ -1,0 +1,33 @@
+{
+  "name": "proptychain",
+  "version": "1.0.0",
+  "description": "Institutional real estate asset tokenization platform — ERC-20 property shares, KYC, and on-chain marketplace.",
+  "private": true,
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "test:coverage": "hardhat coverage",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
+    "frontend": "npm --prefix frontend run dev"
+  },
+  "keywords": [
+    "real-estate",
+    "tokenization",
+    "erc-20",
+    "solidity",
+    "openzeppelin",
+    "hardhat"
+  ],
+  "author": "ProptyChain",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.17"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.1.0",
+    "dotenv": "^16.4.7"
+  }
+}

@@ -1,0 +1,16 @@
+node_modules/
+artifacts/
+cache/
+coverage/
+coverage.json
+typechain-types/
+.env
+.env.local
+frontend/.next/
+frontend/out/
+frontend/node_modules/
+frontend/.env.local
+.DS_Store
+*.log
+.idea/
+.vscode/

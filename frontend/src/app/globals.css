@@ -1,0 +1,91 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Outfit:wght@300;400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  background: #07090f;
+  color: #f4eee2;
+  font-family: Outfit, system-ui, sans-serif;
+}
+
+.grain {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.035) 0.5px, transparent 0.5px);
+  background-size: 3px 3px;
+}
+
+.gold-rule {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.55), transparent);
+}
+
+.stat-grid {
+  background:
+    linear-gradient(180deg, rgba(212, 175, 55, 0.08), transparent 40%),
+    #121a28;
+}
+
+input,
+textarea,
+select {
+  @apply w-full rounded-xl border border-white/10 bg-navy px-4 py-3 text-sm text-cream outline-none transition placeholder:text-mute/70 focus:border-gold/50;
+}
+
+label {
+  @apply mb-1.5 block text-[11px] font-medium uppercase tracking-[0.18em] text-mute;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-medium transition disabled:cursor-not-allowed disabled:opacity-50;
+}
+
+.btn-gold {
+  @apply btn bg-gold text-ink hover:bg-gold-bright;
+}
+
+.btn-ghost {
+  @apply btn border border-white/10 text-cream hover:border-gold/40 hover:text-gold-bright;
+}
+
+.btn-line {
+  @apply btn border border-gold/40 text-gold hover:bg-gold/10;
+}
+
+.card {
+  @apply rounded-3xl border border-white/10 bg-panel shadow-gold;
+}
+
+.table-wrap {
+  @apply overflow-hidden rounded-2xl border border-white/10;
+}
+
+table {
+  @apply w-full text-left text-sm;
+}
+
+th {
+  @apply bg-navy/80 px-4 py-3 text-[11px] font-medium uppercase tracking-[0.16em] text-mute;
+}
+
+td {
+  @apply border-t border-white/5 px-4 py-3.5;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: #2a3344;
+  border-radius: 99px;
+}
